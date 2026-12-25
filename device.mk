@@ -288,6 +288,8 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     FrameworkOverlayMoonstone \
+    SettingsOverlayMoonstone \
+    SettingsOverlaySunstone \
     FrameworkOverlaySunstone
 
 PRODUCT_COPY_FILES += \
@@ -522,3 +524,5 @@ PRODUCT_PACKAGES += \
 
 # Inherit from proprietary targets
 $(call inherit-product, vendor/xiaomi/stone/stone-vendor.mk)
+
+PRODUCT_PACKAGES += Aperture
