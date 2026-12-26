@@ -14,3 +14,6 @@ audio.sys.offload.pstimeout.secs=3
 audio.sys.routing.latency=0
 av.offload.enable=true
 ro.lunaris.maintainer=@Parvez52
+
+# eBPF
+ro.bpf.kver_override=5.10.239
