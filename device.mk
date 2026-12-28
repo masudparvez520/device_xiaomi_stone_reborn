@@ -531,3 +531,4 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, vendor/xiaomi/stone/stone-vendor.mk)
 
 PRODUCT_PACKAGES += Aperture
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
