@@ -39,6 +39,11 @@ PRODUCT_PACKAGES += \
     checkpoint_gc \
     otapreopt_script
 
+# Dolby
+$(call inherit-product, hardware/dolby/dolby.mk)
+
+PRODUCT_PACKAGES += DolbyAtmos
+
 # Audio
 PRODUCT_PACKAGES += \
     android.hardware.audio@7.0-impl \
