@@ -532,3 +532,5 @@ $(call inherit-product, vendor/xiaomi/stone/stone-vendor.mk)
 
 PRODUCT_PACKAGES += Aperture
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+PRODUCT_COPY_FILES += vendor/xiaomi/stone/proprietary/vendor/etc/SVIConfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/SVIConfig.xml
+PRODUCT_COPY_FILES += vendor/xiaomi/stone/proprietary/vendor/etc/display/advanced_sf_offsets.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/advanced_sf_offsets.xml
